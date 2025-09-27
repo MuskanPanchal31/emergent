@@ -122,7 +122,7 @@ const Navbar = () => {
               onClick={() => scrollToSection('#contact')}
             >
               Get Started
-            </button>
+            </Button>
 
             {/* Mobile Menu Button */}
             <button
